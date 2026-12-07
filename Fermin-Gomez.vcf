@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Gómez;Fermín;;;
+FN:Fermín Gómez
+ORG:IDI HAUS
+TITLE:Founder & Principal Architect
+TEL;TYPE=CELL,WORK:+13463729686
+EMAIL;TYPE=WORK:info@idihaus.com
+URL:https://idihaus.com
+ADR;TYPE=WORK:;;;The Woodlands;Texas;;USA
+END:VCARD
